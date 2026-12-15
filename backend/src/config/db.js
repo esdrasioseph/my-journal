@@ -6,6 +6,7 @@ export async function connectDB() {
         console.log("Conectado ao MongoDB!");
     } catch (error) {
         console.error("Erro ao conectar no banco:", error);
+        process.exit(1);
     }
 }
 

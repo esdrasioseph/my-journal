@@ -75,13 +75,13 @@ router.post("/login", async (req: Request, res: Response) => {
     const user = await User.findOne({ email: req.body.email });
 
     if (!user) {
-      return res.status(404).json({ message: "User not found!" });
+      return res.status(404).json({ message: "Invalid credentials" });
     }
 
     const isPassword = await verify(user.password, userInfo.password);
 
     if (!isPassword) {
-      return res.status(404).json({ message: "Incorrect password!" });
+      return res.status(404).json({ message: "Invalid credentials" });
     }
 
     // Após a verificação da existência do usuário e da senha, geramos o token JWT

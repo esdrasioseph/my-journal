@@ -89,7 +89,7 @@ function Journal() {
   };
   useEffect(() => {
     getName().then((res) => setNamePlaceholder(res.data.name));
-  });
+  }, []);
 
   const [logoutOpen, setLogoutOpen] = useState(false);
 
