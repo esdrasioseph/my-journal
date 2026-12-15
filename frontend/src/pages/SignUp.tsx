@@ -58,7 +58,7 @@ const SingIn = () => {
             onChange={handleChange}
             id="name"
             name="name"
-            className="flex-1 shrink-0 bg-white rounded-md outline-none focus:ring-2 ring-sky-300 text-black"
+            className="bg-white rounded-md outline-none focus:ring-2 ring-sky-300 text-black"
           />
         </div>
 
@@ -70,7 +70,7 @@ const SingIn = () => {
             onChange={handleChange}
             id="email"
             name="email"
-            className="flex-1 shrink-0 bg-white rounded-md outline-none focus:ring-2 ring-sky-300 text-black"
+            className="bg-white rounded-md outline-none focus:ring-2 ring-sky-300 text-black"
           />
         </div>
 
@@ -82,7 +82,7 @@ const SingIn = () => {
             onChange={handleChange}
             id="password"
             name="password"
-            className="flex-1 shrink-0 bg-white rounded-md outline-none focus:ring-2 ring-sky-300 text-black"
+            className="bg-white rounded-md outline-none focus:ring-2 ring-sky-300 text-black"
           />
         </div>
 
