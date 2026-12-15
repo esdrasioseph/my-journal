@@ -52,7 +52,7 @@ const Login = () => {
             id="email"
             value={email}
             name="email"
-            className="bg-white rounded-md outline-none focus:ring-2 ring-sky-300 text-black"
+            className="flex-1 shrink-0 bg-white rounded-md outline-none focus:ring-2 ring-sky-300 text-black"
             onChange={(ev) => emailChange(ev)}
           />
         </div>
@@ -64,7 +64,7 @@ const Login = () => {
             id="password"
             value={password}
             name="password"
-            className="bg-white rounded-md outline-none focus:ring-2 ring-sky-300 text-black"
+            className="flex-1 shrink-0 bg-white rounded-md outline-none focus:ring-2 ring-sky-300 text-black"
             onChange={(ev) => passwordChange(ev)}
           />
         </div>

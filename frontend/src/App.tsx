@@ -3,7 +3,7 @@ import "./App.css";
 import Login from "./pages/Login";
 import Journal from "./pages/Journal";
 import { PrivateRoute } from "./components/PrivateRoute";
-import SingIn from "./pages/SingIn";
+import SingIn from "./pages/SignUp";
 
 const App = () => {
   return (

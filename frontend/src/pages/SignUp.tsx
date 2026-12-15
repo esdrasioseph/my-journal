@@ -48,7 +48,7 @@ const SingIn = () => {
         onSubmit={handleSubmit}
         className="grid gap-6 w-72 bg-sky-800 items-center p-4 rounded-lg"
       >
-        <h2 className="text-3xl text-center mb-2">Sing in</h2>
+        <h2 className="text-3xl text-center mb-2">Sign up</h2>
 
         <div className="flex gap-2">
           <label htmlFor="name">Name:</label>
@@ -58,7 +58,7 @@ const SingIn = () => {
             onChange={handleChange}
             id="name"
             name="name"
-            className="bg-white rounded-md outline-none focus:ring-2 ring-sky-300 text-black"
+            className="flex-1 shrink-0 bg-white rounded-md outline-none focus:ring-2 ring-sky-300 text-black"
           />
         </div>
 
@@ -70,7 +70,7 @@ const SingIn = () => {
             onChange={handleChange}
             id="email"
             name="email"
-            className="bg-white rounded-md outline-none focus:ring-2 ring-sky-300 text-black"
+            className="flex-1 shrink-0 bg-white rounded-md outline-none focus:ring-2 ring-sky-300 text-black"
           />
         </div>
 
@@ -82,7 +82,7 @@ const SingIn = () => {
             onChange={handleChange}
             id="password"
             name="password"
-            className="bg-white rounded-md outline-none focus:ring-2 ring-sky-300 text-black"
+            className="flex-1 shrink-0 bg-white rounded-md outline-none focus:ring-2 ring-sky-300 text-black"
           />
         </div>
 
