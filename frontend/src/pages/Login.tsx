@@ -41,7 +41,7 @@ const Login = () => {
     <div className="flex min-h-screen items-center justify-center">
       <form
         onSubmit={handleLogin}
-        className="grid grid-cols-1 gap-6 w-72 bg-sky-800 items-center p-4 rounded-lg"
+        className="grid grid-cols-1 gap-6 w-72 min-w-fit bg-sky-800 items-center p-4 rounded-lg"
       >
         <h2 className="text-3xl text-center mb-2">Login</h2>
 
